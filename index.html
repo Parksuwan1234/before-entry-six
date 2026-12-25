@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="description" content="체험의 줄거리나 정답을 공개하지 않고 여섯 가지 참여 조건을 정리해 예약 안내문을 만드세요."><title>입장 전 여섯 질문 | 추리 체험 안내문 만들기</title>
+<style>
+*{box-sizing:border-box}body{--dark:#112924;--green:#105847;--pale:#e8f1eb;--bg:#f7f6ef;--line:#bbc8c0;margin:0;color:var(--dark);background:var(--bg);font-family:"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.58;word-break:keep-all}main,footer{max-width:1140px;margin:auto;padding:0 28px}header{padding:35px 0 27px;border-bottom:2px solid var(--dark)}.eyebrow{font:700 .76rem/1.5 ui-monospace,monospace;letter-spacing:.1em;color:var(--green);margin:0 0 12px}h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,4vw,3.25rem);line-height:1.18;letter-spacing:-.06em}header p{margin-top:14px;max-width:740px;font-size:1.04rem}button,select{font:inherit;color:inherit;cursor:pointer;border-radius:8px;min-height:46px;border:1px solid var(--line);background:white;padding:9px 13px}button{font-weight:bold}button:hover,select:hover{border-color:var(--green)}:focus-visible{outline:3px solid #bd5600;outline-offset:3px}.topline,.btns{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.topline{justify-content:space-between}.small,footer{font-size:.89rem;color:#405650}article{display:grid;grid-template-columns:1.08fr 1fr;gap:36px;margin:29px 0 20px;align-items:start}.item{display:grid;grid-template-columns:34px 1fr;align-items:start;padding:14px 0;border-bottom:1px solid var(--line);gap:8px}label{font-weight:700;font-size:1.04rem}.num{font:700 .9rem/27px ui-monospace,monospace;color:var(--green)}select{display:block;width:100%;margin-top:6px}h2{font-size:1.26rem;letter-spacing:-.03em}.tip{margin:12px 0 0}aside{position:sticky;top:12px;min-width:0}.ticket{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:0 10px 35px #173e3110}.ticket-head{background:var(--green);color:white;padding:21px 24px}.ticket-head h2{font-size:1.4rem;margin:6px 0}.ticket-head span{font-size:.87rem}.sheet{padding:20px 24px}.tag{display:inline-block;font-weight:700;background:var(--pale);color:#164d3d;font-size:.88rem;border-radius:6px;padding:5px 10px}.tag.example{color:#742f0a;background:#ffe8d3}dl{margin:14px 0}dl div{padding:7px 0;display:grid;grid-template-columns:5em 1fr;gap:6px}dt{font-weight:700;color:var(--green)}dd{margin:0}.uncertain{color:#84410e}hr{border:0;border-top:1px dashed #83968d;margin:13px 0}.actions{margin:17px 0 8px}.primary{background:var(--green);color:white;border-color:var(--green)}.selectbox{width:100%;line-height:1.6;min-height:12em;padding:10px;font-family:inherit;font-size:1rem;resize:vertical}footer{padding-top:17px;border-top:1px solid var(--line);margin-top:28px;padding-bottom:26px}details{margin:10px 0}summary{cursor:pointer;color:var(--green);font-weight:bold}
+@media(max-width:860px){article{grid-template-columns:1fr;margin:19px 0;gap:22px}aside{position:static}main,footer{padding-left:18px;padding-right:18px}.item{grid-template-columns:24px 1fr}.topline{gap:12px}select{font-size:.94rem}header{padding:25px 0}.sheet{padding:16px}.ticket-head{padding:17px}dl div{display:block}dt{margin-bottom:3px}}
+@media print{body{background:white;color:black}article{display:block}header,section,footer,.actions,.hint,details,#copyStatus{display:none}.ticket{border:0;box-shadow:none}.ticket-head{background:none;color:black;border-bottom:2px solid black}aside{position:static}dl div{display:grid;grid-template-columns:5em 1fr}}
+@media(max-width:640px){.item>div{max-width:100%}select{width:100%;min-width:0;max-width:100%;text-overflow:ellipsis}.item .pick{font-size:.93rem;color:#255b4c;padding:4px 2px 0;overflow-wrap:anywhere}.item .pick:empty{display:none}.btns button{flex-grow:1}article>*{min-width:0}.topline{align-items:stretch}.actions{gap:6px}.actions button{padding-inline:8px}.sheet{overflow-wrap:anywhere}h1{line-height:1.27}.eyebrow{letter-spacing:.03em}}
+@media(min-width:641px){.pick{display:none}}
+@media (max-height:760px){aside{position:static}}
+@media print {#raw, .pick{display:none!important} .sheet{padding-top:8px}.ticket-head span{color:black!important} .ticket{break-inside:avoid;overflow:visible} .sheet dd {color:#111}}
+</style>
+<body><main>
+<header><div class="eyebrow">MYSTERY ROOM / BEFORE YOU BOOK</div><h1>입장 전 여섯 질문</h1><p>범인은 비밀로 해도, 작은 글씨를 읽어야 하는지는 미리 알 수 있어야 합니다. 추리 체험을 준비하는 분이 확인한 조건만 골라 주세요. 줄거리나 정답을 적지 않고도 예약 안내문을 만들 수 있습니다.</p></header>
+<article>
+<section aria-labelledby="edit"><div class="topline"><h2 id="edit">운영자가 확인한 조건</h2><div class="btns"><button id="sample" type="button">가상 예시 보기</button><button id="reset" type="button">처음부터</button></div></div>
+<p class="small tip">예시를 누르면 지금 선택한 내용이 바뀝니다. 실제 안내문은 ‘처음부터’를 누른 뒤 작성해 주세요.</p>
+<div id="inputs"></div>
+<p class="small tip">알맞은 선택지가 없는 항목은 ‘아직 모름’으로 남겨 주세요. 페이지를 닫으면 선택한 내용은 저장되지 않습니다.</p></section>
+<aside aria-label="참가자용 안내문 미리보기">
+<div class="ticket"><div class="ticket-head"><span>참가자용 안내문</span><h2>예약 전에 확인해 주세요</h2><span id="progress" role="status"></span></div>
+<div class="sheet"><div id="flag" class="tag"></div><dl id="list"></dl><hr><p id="guide"></p></div></div>
+<div class="btns actions"><button class="primary" type="button" id="copy">안내문 복사</button><button id="save" type="button">텍스트 저장</button><button type="button" id="print">인쇄</button></div>
+<p id="copyStatus" role="status" class="small"></p><details id="raw"><summary>복사용 원문 보기</summary><textarea id="text" class="selectbox" aria-label="안내문 원문" readonly></textarea></details>
+<p class="small hint">예시를 바꿔도 예시 표시는 유지됩니다. ‘내 선택으로 돌아가기’를 누르면 예시를 보기 전으로 돌아갑니다. 실제 지원 여부는 해당 체험 운영자가 확인해야 합니다.</p></aside></article>
+</main>
+<footer>기획의 출발점은 추리 체험의 내용과 참여 조건을 구분해 안내하자는 생각입니다. 문항 구성, 문구, 화면과 기능 구현에 생성형 AI를 사용했습니다. 이 도구는 선택한 내용을 따로 저장하거나 서버로 보내지 않습니다.</footer>
+<script>
+const questions=[
+['음성','소리로만 주어지는 정보가 있나요?','소리를 듣지 않아도 모든 정보를 알 수 있습니다.','일부 정보는 소리를 들어야 알 수 있습니다.','소리로 나오는 정보는 글로도 제공합니다.'],
+['글자','작은 글씨를 읽어야 하나요?','작은 글씨를 읽을 필요가 없습니다.','작은 글씨를 직접 읽어야 합니다.','큰 글자 자료를 요청할 수 있습니다.'],
+['색상','색으로만 구별하는 정보가 있나요?','색을 구별하지 않아도 됩니다.','색을 직접 구별해야 하는 부분이 있습니다.','색을 구별하기 어려운 경우 기호로도 확인할 수 있습니다.'],
+['이동','체험 중 자리를 옮겨야 하나요?','한자리에 앉아 체험할 수 있습니다.','체험 중 자리를 옮겨야 합니다.','이동하지 않는 역할을 미리 요청할 수 있습니다.'],
+['휴식','도중에 쉬었다가 돌아와도 되나요?','잠깐 쉬었다가 같은 역할로 돌아올 수 있습니다.','중간에 자리를 비우면 다시 참여하기 어렵습니다.','미리 협의하면 쉬는 시간을 정할 수 있습니다.'],
+['역할','맡게 될 역할을 조정할 수 있나요?','참가자가 현장에서 역할을 고를 수 있습니다.','정해진 역할은 바꾸기 어렵습니다.','예약 전에 역할 조정을 요청할 수 있습니다.']
+];
+function build(state,sample){
+ const count=state.filter(v=>v>0).length;
+ const badge=sample?'가상 예시 · 실제 체험 정보가 아닙니다':count===6?'운영자가 여섯 항목을 선택한 안내문':'확인이 필요한 항목이 있습니다';
+ const rows=questions.map((q,i)=>[q[0],state[i]===0?'운영자에게 확인해 주세요.':q[1+state[i]]]);
+ const guide=count===6?'개인별로 필요한 지원이나 구체적인 이동 경로는 예약 전에 문의해 주세요.':'아직 모르는 항목은 지원이 어렵다는 뜻이 아닙니다. 필요한 조건은 예약 전에 운영자에게 문의해 주세요.';
+ const text=['예약 전에 확인해 주세요',badge,'',...rows.map(([a,b])=>a+'  '+b),'',guide].join('\n');
+ return {count,badge,rows,guide,text};
+}
+const get=id=>document.getElementById(id);
+let sample=false;
+const controls=questions.map((q,i)=>{
+ const box=document.createElement('div'),n=document.createElement('span'),label=document.createElement('label'),sel=document.createElement('select');
+ box.className='item';n.className='num';n.textContent=String(i+1).padStart(2,'0');label.textContent=q[1];sel.id='q'+i;label.htmlFor=sel.id;
+ ['아직 모름',...q.slice(2)].forEach((str,k)=>sel.add(new Option(str,String(k))));
+ const wrap=document.createElement('div');wrap.style.minWidth='0';const pick=document.createElement('p');pick.className='pick';pick.id='s'+i;pick.setAttribute('aria-hidden','true');wrap.append(label,sel,pick);box.append(n,wrap);get('inputs').append(box);sel.onchange=render;return sel;
+});
+function render(){
+ const state=controls.map(c=>Number(c.value));const out=build(state,sample);
+ controls.forEach((c,i)=>get('s'+i).textContent=state[i]&&c.clientWidth<370&&c.options[c.selectedIndex].text.length*15>c.clientWidth-35?c.options[c.selectedIndex].text:'');
+ get('progress').textContent=(sample?'가상 예시 · ':'')+'선택 '+out.count+'개 · 미확인 '+(6-out.count)+'개';
+ get('flag').className='tag'+(sample?' example':'');get('flag').textContent=out.badge;
+ get('list').replaceChildren(...out.rows.map(([title,answer],i)=>{
+ const box=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=title;dd.textContent=answer;
+ if(!state[i])dd.className='uncertain';box.append(dt,dd);return box;
+ }));
+ get('guide').textContent=out.guide;get('text').value=out.text;get('copyStatus').textContent='';
+}
+function apply(vals,example){sample=example;controls.forEach((el,i)=>el.value=String(vals[i]));render()}
+let previous=null;
+get('sample').onclick=()=>{
+ if(sample){const save=previous||[0,0,0,0,0,0];previous=null;apply(save,false);get('sample').textContent='가상 예시 보기';return}
+ previous=controls.map(c=>Number(c.value));apply([3,2,1,3,1,0],true);get('sample').textContent='내 선택으로 돌아가기';
+};
+get('reset').onclick=()=>{previous=null;get('sample').textContent='가상 예시 보기';apply([0,0,0,0,0,0],false)};
+get('copy').onclick=async()=>{try{await navigator.clipboard.writeText(get('text').value);get('copyStatus').textContent='안내문을 복사했습니다.'}catch{get('raw').open=true;get('text').select();get('copyStatus').textContent='선택한 글을 직접 복사해 주세요.'}};
+get('save').onclick=()=>{const u=URL.createObjectURL(new Blob(['\uFEFF'+get('text').value],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=u;a.download=sample?'가상예시_여섯질문.txt':'예약전_여섯질문.txt';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
+get('print').onclick=()=>window.print();
+render();
+</script>
+</body></html>
